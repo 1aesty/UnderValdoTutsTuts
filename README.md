@@ -17,13 +17,13 @@ Internet funcionando
 4. só rodar o bot.py e ser feliz.
 
 ## Comandos
-!play <música>: Toca música ou adiciona à fila. Alias: !p
-~~!playnext <música>: Adiciona como próxima. Alias: !pn~~ BUG, devido a implementação porca do gemini, o comando ta so duplicando a musica anterior.
-!skip: Pula música. Alias: !s
-!queue: Mostra fila. Alias: !q
-!remove: Menu para remover músicas da fila. Alias: !rm
-!effect <efeito>: Aplica efeito (off, bassboost, nightcore, slowed_reverb, 8d, vaporwave). Alias: !fx
-!stop: Desconecta e limpa tudo. Alias: !leave
+!play <música>: Toca música ou adiciona à fila. Alias: !p  
+~~!playnext <música>: Adiciona como próxima. Alias: !pn~~ BUG, devido a implementação porca do gemini, o comando ta so duplicando a musica anterior.  
+!skip: Pula música. Alias: !s  
+!queue: Mostra fila. Alias: !q  
+!remove: Menu para remover músicas da fila. Alias: !rm  
+!effect <efeito>: Aplica efeito (off, bassboost, nightcore, slowed_reverb, 8d, vaporwave). Alias: !fx  
+!stop: Desconecta e limpa tudo. Alias: !leave  
 
 ## Sugestões de Melhoria
 - Detecção de links automaticamente (pra achar a música mais rápida ao invés de pesquisar o link e ai sim selecionar)
