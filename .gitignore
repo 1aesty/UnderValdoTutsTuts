@@ -1,0 +1,5 @@
+*credentials.py
+*.env
+__pycache__/
+*.pyc
+backup.py
